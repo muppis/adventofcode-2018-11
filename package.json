@@ -10,7 +10,7 @@
   "author": "Mattias Åberg",
   "license": "ISC",
   "dependencies": {
-    "ts-node": "^8.0.3",
+    "ts-node": "^8.10.2",
     "typescript": "^3.4.1"
   }
 }
